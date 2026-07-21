@@ -84,7 +84,7 @@ These test cases verify the system's behavior when incorrect or unauthorized inp
     1.  Navigate to the Login page.
     2.  Enter "Admin" into the 'Username' field.
     3.  Enter "WrongPassword" into the 'Password' field.
-    4.  Click the 'Login' button.
+    4.  Click the 'Login' button.s
 *   **Expected Result:** An "Invalid credentials" error message is displayed. The user remains on the Login page.
 *   **Priority:** High
 
