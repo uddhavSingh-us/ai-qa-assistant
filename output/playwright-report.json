@@ -1,0 +1,1539 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chromium"
+    ],
+    "configFile": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\playwright.config.ts",
+    "rootDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Uddhav/Desktop/AI-powerd testing/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "output/playwright-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "OrangeHRM Login Feature",
+          "file": "login.spec.ts",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "LGN-TC-001: Verify successful login with valid username and password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24179,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 20
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 19
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 4256
+                        },
+                        {
+                          "title": "Expected Result: The user is successfully redirected to the HR Dashboard",
+                          "duration": 943
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:29:49.948Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-9298edd051da34984854",
+              "file": "login.spec.ts",
+              "line": 33,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-002: Verify that characters entered in the Password field are masked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 17495,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Type any characters (e.g., \"password123\") into the 'Password' field",
+                          "duration": 48
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:29:49.885Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-7c67e025f80918685abe",
+              "file": "login.spec.ts",
+              "line": 49,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-003: Verify that pressing the Enter key submits the login form",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 27788,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 31
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 25
+                        },
+                        {
+                          "title": "With the focus still on the 'Password' field, press the 'Enter' key",
+                          "duration": 2579
+                        },
+                        {
+                          "title": "Expected Result: The user is successfully redirected to the HR Dashboard",
+                          "duration": 912
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:29:50.027Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-eab07ff30378da175f91",
+              "file": "login.spec.ts",
+              "line": 58,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-004: Verify successful logout redirects to the Login page",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 30093,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 10,
+                          "line": 23
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 10,
+                            "line": 23
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 20,
+                            "line": 25
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\n \u001b[90m 27 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:25:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T04:29:49.910Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-a4bd6-redirects-to-the-Login-page-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 10,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-7a3ce35e8df075aa7b2a",
+              "file": "login.spec.ts",
+              "line": 74,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-005: Verify login failure with an invalid username and valid password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9263,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"InvalidUser\" into the 'Username' field",
+                          "duration": 16
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 12
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 52
+                        },
+                        {
+                          "title": "Expected Result: An \"Invalid credentials\" error message is displayed. The user remains on the Login page.",
+                          "duration": 2346
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:09.588Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-9e99f344b13238134298",
+              "file": "login.spec.ts",
+              "line": 95,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-006: Verify login failure with a valid username and invalid password",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30070,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 10,
+                          "line": 23
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 10,
+                            "line": 23
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 20,
+                            "line": 25
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\n \u001b[90m 27 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:25:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T04:30:16.304Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-749ce-ername-and-invalid-password-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 10,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-fb34331e2fd8e2b7b55c",
+              "file": "login.spec.ts",
+              "line": 111,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-007: Verify login failure with both invalid username and invalid password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9980,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"InvalidUser\" into the 'Username' field",
+                          "duration": 33
+                        },
+                        {
+                          "title": "Enter \"WrongPassword\" into the 'Password' field",
+                          "duration": 33
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 47
+                        },
+                        {
+                          "title": "Expected Result: An \"Invalid credentials\" error message is displayed. The user remains on the Login page.",
+                          "duration": 2378
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:18.879Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-782ecdb5cc9d8c696243",
+              "file": "login.spec.ts",
+              "line": 127,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-008: Verify login failure when attempting to use a non-existent but validly formatted username",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 25211,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"NonExistentUser\" into the 'Username' field",
+                          "duration": 34
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 29
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 47
+                        },
+                        {
+                          "title": "Expected Result: An \"Invalid credentials\" error message is displayed. The user remains on the Login page.",
+                          "duration": 3151
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:19.877Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-cc1b5b0703355e8e833c",
+              "file": "login.spec.ts",
+              "line": 143,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-009: Verify system resilience against SQL injection in the username field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 10289,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"' OR '1'='1\" into the 'Username' field",
+                          "duration": 43
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 26
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 63
+                        },
+                        {
+                          "title": "Expected Result: Login fails. An \"Invalid credentials\" message is displayed, and no unauthorized access is granted.",
+                          "duration": 2196
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:22.988Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-6f07bc0a9ce0dd497da3",
+              "file": "login.spec.ts",
+              "line": 159,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-010: Verify system resilience against SQL injection in the password field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8139,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 34
+                        },
+                        {
+                          "title": "Enter \"' OR '1'='1\" into the 'Password' field",
+                          "duration": 61
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 53
+                        },
+                        {
+                          "title": "Expected Result: Login fails. An \"Invalid credentials\" message is displayed, and no unauthorized access is granted.",
+                          "duration": 2271
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:28.889Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-89070c65e2436992de62",
+              "file": "login.spec.ts",
+              "line": 175,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-011: Verify login with a username at its minimum valid length (assumed 1 char)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 14587,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"a\" into the 'Username' field",
+                          "duration": 22
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 22
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 58
+                        },
+                        {
+                          "title": "Expected Result: \"Invalid credentials\" error message is displayed",
+                          "duration": 3341
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:33.466Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-dda952ddfa6a4720fb6c",
+              "file": "login.spec.ts",
+              "line": 198,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-012: Verify login with a password at its minimum valid length (assumed 1 char)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30054,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 10,
+                          "line": 23
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 10,
+                            "line": 23
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 20,
+                            "line": 25
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\n \u001b[90m 27 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:25:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T04:30:37.070Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-83df5-alid-length-assumed-1-char--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 10,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-775ab4fafb17b7692d24",
+              "file": "login.spec.ts",
+              "line": 215,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-013: Verify login with a username at its maximum valid length (assumed 255 chars)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 11435,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\" (255 chars) into the 'Username' field",
+                          "duration": 16
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 18
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 50
+                        },
+                        {
+                          "title": "Expected Result: \"Invalid credentials\" error message is displayed",
+                          "duration": 3005
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:45.112Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-3fea3d91ec23ed27f904",
+              "file": "login.spec.ts",
+              "line": 232,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-014: Verify login with a password at its maximum valid length (assumed 255 chars)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30059,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 10,
+                          "line": 23
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 10,
+                            "line": 23
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m'OrangeHRM Login Feature'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 22 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n \u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:23:10\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 20,
+                            "line": 25
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 23 |\u001b[39m     test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 24 |\u001b[39m         \u001b[90m// Navigate to the Login page before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m         \u001b[90m// Assert that we are on the login page\u001b[39m\n \u001b[90m 27 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:25:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T04:30:47.370Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-ef880-d-length-assumed-255-chars--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 10,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-fc78316e375910e7ae15",
+              "file": "login.spec.ts",
+              "line": 250,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-015: Verify system handling of a username exceeding maximum allowed length",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 22603,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:284:65\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:283:9",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 65,
+                          "line": 284
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 282 |\u001b[39m         \u001b[90m// Expected Result: The system should treat it as \"Invalid credentials\" or a validation error.\u001b[39m\n \u001b[90m 283 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: System displays \"Invalid credentials\" error'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 284 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 285 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 286 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 287 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 65,
+                            "line": 284
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 282 |\u001b[39m         \u001b[90m// Expected Result: The system should treat it as \"Invalid credentials\" or a validation error.\u001b[39m\n \u001b[90m 283 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: System displays \"Invalid credentials\" error'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 284 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 285 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 286 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 287 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:284:65\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:283:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\" (256 chars) into the 'Username' field",
+                          "duration": 22
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 21
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 44
+                        },
+                        {
+                          "title": "Expected Result: System displays \"Invalid credentials\" error",
+                          "duration": 5013,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:284:65\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:283:9",
+                            "location": {
+                              "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                              "column": 65,
+                              "line": 284
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 282 |\u001b[39m         \u001b[90m// Expected Result: The system should treat it as \"Invalid credentials\" or a validation error.\u001b[39m\n \u001b[90m 283 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: System displays \"Invalid credentials\" error'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 284 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 285 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 286 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 287 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:48.102Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-c0d99-ding-maximum-allowed-length-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 65,
+                        "line": 284
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-63a55efd0ad31b7b5647",
+              "file": "login.spec.ts",
+              "line": 268,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-016: Verify system handling of a password exceeding maximum allowed length",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 13334,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 14
+                        },
+                        {
+                          "title": "Enter \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\" (256 chars) into the 'Password' field",
+                          "duration": 26
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 49
+                        },
+                        {
+                          "title": "Expected Result: System displays \"Invalid credentials\" error",
+                          "duration": 2097
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:30:56.580Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-a2b4657129ae5496aaa7",
+              "file": "login.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-017: Verify login behavior with username containing leading/trailing spaces",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 12670,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:321:76\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:320:9",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 76,
+                          "line": 321
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 319 |\u001b[39m         \u001b[90m// Expected Result: The system should trim the spaces and allow successful login to the Dashboard.\u001b[39m\n \u001b[90m 320 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: Successful login to the Dashboard after trimming spaces'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 321 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 322 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/dashboard/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 323 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 324 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 76,
+                            "line": 321
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 319 |\u001b[39m         \u001b[90m// Expected Result: The system should trim the spaces and allow successful login to the Dashboard.\u001b[39m\n \u001b[90m 320 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: Successful login to the Dashboard after trimming spaces'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 321 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 322 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/dashboard/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 323 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 324 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:321:76\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:320:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \" Admin \" (with leading and trailing spaces) into the 'Username' field",
+                          "duration": 42
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 16
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 51
+                        },
+                        {
+                          "title": "Expected Result: Successful login to the Dashboard after trimming spaces",
+                          "duration": 5019,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:321:76\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:320:9",
+                            "location": {
+                              "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                              "column": 76,
+                              "line": 321
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 319 |\u001b[39m         \u001b[90m// Expected Result: The system should trim the spaces and allow successful login to the Dashboard.\u001b[39m\n \u001b[90m 320 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: Successful login to the Dashboard after trimming spaces'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 321 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 322 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/dashboard/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 323 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 324 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:08.049Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-20342-ing-leading-trailing-spaces-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 76,
+                        "line": 321
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-8c45babe0301de8e8db2",
+              "file": "login.spec.ts",
+              "line": 309,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-018: Verify login behavior with password containing leading/trailing spaces",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 28056,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 27
+                        },
+                        {
+                          "title": "Enter \" admin123 \" (with leading and trailing spaces) into the 'Password' field",
+                          "duration": 16
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 3479
+                        },
+                        {
+                          "title": "Expected Result: An \"Invalid credentials\" error message is displayed",
+                          "duration": 908
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:09.937Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-d479788bf652d1d6feee",
+              "file": "login.spec.ts",
+              "line": 326,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-019: Verify validation message for an empty Username field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 20965,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Leave the 'Username' field empty",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Enter \"admin123\" into the 'Password' field",
+                          "duration": 20
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 54
+                        },
+                        {
+                          "title": "Expected Result: A validation message \"Required\" is displayed next to the 'Username' field",
+                          "duration": 20
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:11.663Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-ea6ab129dde36103f457",
+              "file": "login.spec.ts",
+              "line": 345,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-020: Verify validation message for an empty Password field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8444,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter \"Admin\" into the 'Username' field",
+                          "duration": 40
+                        },
+                        {
+                          "title": "Leave the 'Password' field empty",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 125
+                        },
+                        {
+                          "title": "Expected Result: A validation message \"Required\" is displayed next to the 'Password' field",
+                          "duration": 15
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:18.434Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-41aacb0318468f8c7efd",
+              "file": "login.spec.ts",
+              "line": 363,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-021: Verify validation messages for both empty Username and Password fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 12375,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Leave both the 'Username' and 'Password' fields empty",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Click the 'Login' button",
+                          "duration": 42
+                        },
+                        {
+                          "title": "Expected Result: \"Required\" validation messages are displayed next to both fields",
+                          "duration": 27
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:21.823Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-2b90263c51939c712439",
+              "file": "login.spec.ts",
+              "line": 381,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-022: Verify that 'Required' validation appears for Username field upon losing focus",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25166,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(2) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(2) > div > span')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(2) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(2) > div > span')\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:407:51\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:405:9",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 51,
+                          "line": 407
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 405 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Username\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 406 |\u001b[39m             \u001b[36mconst\u001b[39m usernameFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(2) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 407 |\u001b[39m             \u001b[36mawait\u001b[39m expect(usernameFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 408 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 409 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 410 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 51,
+                            "line": 407
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(2) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(2) > div > span')\u001b[22m\n\n\n\u001b[0m \u001b[90m 405 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Username\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 406 |\u001b[39m             \u001b[36mconst\u001b[39m usernameFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(2) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 407 |\u001b[39m             \u001b[36mawait\u001b[39m expect(usernameFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 408 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 409 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 410 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:407:51\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:405:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click into the 'Username' field",
+                          "duration": 63
+                        },
+                        {
+                          "title": "Without entering any text, click into the 'Password' field to make the 'Username' field lose focus",
+                          "duration": 46
+                        },
+                        {
+                          "title": "Expected Result: A \"Required\" validation message appears next to the 'Username' field",
+                          "duration": 5023,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(2) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(2) > div > span')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(2) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(2) > div > span')\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:407:51\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:405:9",
+                            "location": {
+                              "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                              "column": 51,
+                              "line": 407
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 405 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Username\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 406 |\u001b[39m             \u001b[36mconst\u001b[39m usernameFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(2) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 407 |\u001b[39m             \u001b[36mawait\u001b[39m expect(usernameFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 408 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 409 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 410 |\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:27.067Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-09c1a-ame-field-upon-losing-focus-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 51,
+                        "line": 407
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-85bfb97976b3aa10ab02",
+              "file": "login.spec.ts",
+              "line": 398,
+              "column": 9
+            },
+            {
+              "title": "LGN-TC-023: Verify that 'Required' validation appears for Password field upon losing focus",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 17747,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(3) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(3) > div > span')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(3) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(3) > div > span')\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:420:51\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:418:9",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 51,
+                          "line": 420
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 418 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Password\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 419 |\u001b[39m             \u001b[36mconst\u001b[39m passwordFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(3) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 420 |\u001b[39m             \u001b[36mawait\u001b[39m expect(passwordFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 421 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 422 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 423 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 51,
+                            "line": 420
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(3) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(3) > div > span')\u001b[22m\n\n\n\u001b[0m \u001b[90m 418 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Password\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 419 |\u001b[39m             \u001b[36mconst\u001b[39m passwordFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(3) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 420 |\u001b[39m             \u001b[36mawait\u001b[39m expect(passwordFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 421 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 422 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 423 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:420:51\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:418:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Click into the 'Password' field",
+                          "duration": 59
+                        },
+                        {
+                          "title": "Without entering any text, click into the 'Username' field to make the 'Password' field lose focus",
+                          "duration": 44
+                        },
+                        {
+                          "title": "Expected Result: A \"Required\" validation message appears next to the 'Password' field",
+                          "duration": 5016,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(3) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(3) > div > span')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('form > div:nth-child(3) > div > span')\nExpected: \u001b[32m\"Required\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('form > div:nth-child(3) > div > span')\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:420:51\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:418:9",
+                            "location": {
+                              "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                              "column": 51,
+                              "line": 420
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 418 |\u001b[39m         \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Expected Result: A \"Required\" validation message appears next to the \\'Password\\' field'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 419 |\u001b[39m             \u001b[36mconst\u001b[39m passwordFieldValidation \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'form > div:nth-child(3) > div > span'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 420 |\u001b[39m             \u001b[36mawait\u001b[39m expect(passwordFieldValidation)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 421 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 422 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 423 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-07-21T04:31:32.800Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-cc7b2-ord-field-upon-losing-focus-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 51,
+                        "line": 420
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-0e2abd402b13babfc37f",
+              "file": "login.spec.ts",
+              "line": 411,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-21T04:29:48.620Z",
+    "duration": 123745.821,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}
