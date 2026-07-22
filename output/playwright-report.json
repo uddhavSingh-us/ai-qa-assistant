@@ -107,11 +107,11 @@
         {
           "title": "OrangeHRM Login Feature",
           "file": "login.spec.ts",
-          "line": 15,
+          "line": 8,
           "column": 6,
           "specs": [
             {
-              "title": "LGN-TC-001: Verify successful login with valid username and password.",
+              "title": "LGN-TC-001: Verify successful login with valid username and password",
               "ok": false,
               "tags": [],
               "tests": [
@@ -126,7 +126,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "timedOut",
-                      "duration": 30123,
+                      "duration": 30089,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -138,22 +138,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 16,
+                            "line": 13
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:20:11\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 11 |\u001b[39m\n \u001b[90m 12 |\u001b[39m   test(\u001b[32m'LGN-TC-001: Verify successful login with valid username and password'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 13 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:13:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:53:54.973Z",
+                      "startTime": "2026-07-21T14:28:45.717Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-9d48f-alid-username-and-password--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-f39cd-valid-username-and-password-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -161,13 +161,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-1407a1d7066e05a2a059",
+              "id": "41d3fd2474a19feb00a1-9298edd051da34984854",
               "file": "login.spec.ts",
-              "line": 19,
+              "line": 12,
               "column": 7
             },
             {
-              "title": "LGN-TC-002: Verify that characters entered in the Password field are masked.",
+              "title": "LGN-TC-002: Verify that characters entered in the Password field are masked",
               "ok": false,
               "tags": [],
               "tests": [
@@ -182,7 +182,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "timedOut",
-                      "duration": 30094,
+                      "duration": 30142,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -195,21 +195,21 @@
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
                             "column": 16,
-                            "line": 26
+                            "line": 22
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 24 |\u001b[39m\n \u001b[90m 25 |\u001b[39m   test(\u001b[32m'LGN-TC-002: Verify that characters entered in the Password field are masked.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mconst\u001b[39m passwordField \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m passwordField\u001b[33m.\u001b[39mfill(\u001b[32m'password123'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m expect(passwordField)\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'password'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:26:16\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m   test(\u001b[32m'LGN-TC-002: Verify that characters entered in the Password field are masked'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m     \u001b[36mconst\u001b[39m passwordField \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[36mawait\u001b[39m passwordField\u001b[33m.\u001b[39mfill(\u001b[32m'password123'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mawait\u001b[39m expect(passwordField)\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'password'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:22:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:53:55.033Z",
+                      "startTime": "2026-07-21T14:28:45.707Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-136fe--Password-field-are-masked--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-1fa96-e-Password-field-are-masked-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -217,13 +217,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-f222c637cd803678858e",
+              "id": "41d3fd2474a19feb00a1-7c67e025f80918685abe",
               "file": "login.spec.ts",
-              "line": 25,
+              "line": 21,
               "column": 7
             },
             {
-              "title": "LGN-TC-003: Verify that pressing the Enter key submits the login form.",
+              "title": "LGN-TC-003: Verify that pressing the Enter key submits the login form",
               "ok": false,
               "tags": [],
               "tests": [
@@ -238,7 +238,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "timedOut",
-                      "duration": 30154,
+                      "duration": 30140,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -251,21 +251,21 @@
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
                             "column": 16,
-                            "line": 33
+                            "line": 29
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m   test(\u001b[32m'LGN-TC-003: Verify that pressing the Enter key submits the login form.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mconst\u001b[39m passwordField \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m passwordField\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:33:16\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m   test(\u001b[32m'LGN-TC-003: Verify that pressing the Enter key submits the login form'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mpress(\u001b[32m'Enter'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:29:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:53:55.007Z",
+                      "startTime": "2026-07-21T14:28:45.726Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-3fdfc-key-submits-the-login-form--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-d536e--key-submits-the-login-form-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -273,13 +273,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-65c804aaa0755562a75b",
+              "id": "41d3fd2474a19feb00a1-eab07ff30378da175f91",
               "file": "login.spec.ts",
-              "line": 32,
+              "line": 28,
               "column": 7
             },
             {
-              "title": "LGN-TC-004: Verify successful logout redirects to the Login page.",
+              "title": "LGN-TC-004: Verify successful logout redirects to the Login page",
               "ok": false,
               "tags": [],
               "tests": [
@@ -294,7 +294,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "timedOut",
-                      "duration": 30148,
+                      "duration": 30091,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -306,22 +306,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 16,
+                            "line": 39
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:43:11\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 37 |\u001b[39m   test(\u001b[32m'LGN-TC-004: Verify successful logout redirects to the Login page'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 38 |\u001b[39m     \u001b[90m// Precondition: Log in first\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:39:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:53:54.953Z",
+                      "startTime": "2026-07-21T14:28:45.717Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-059ad-edirects-to-the-Login-page--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-a4bd6-redirects-to-the-Login-page-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -329,13 +329,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-5e549e5f354b7946d4b6",
+              "id": "41d3fd2474a19feb00a1-7a3ce35e8df075aa7b2a",
               "file": "login.spec.ts",
-              "line": 42,
+              "line": 37,
               "column": 7
             },
             {
-              "title": "LGN-TC-005: Verify login failure with an invalid username and valid password.",
+              "title": "LGN-TC-005: Verify login failure with an invalid username and valid password",
               "ok": false,
               "tags": [],
               "tests": [
@@ -348,9 +348,9 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 2,
+                      "parallelIndex": 0,
                       "status": "timedOut",
-                      "duration": 30089,
+                      "duration": 30132,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -362,22 +362,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 16,
+                            "line": 57
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:56:11\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 55 |\u001b[39m\n \u001b[90m 56 |\u001b[39m   test(\u001b[32m'LGN-TC-005: Verify login failure with an invalid username and valid password'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 57 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 58 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'InvalidUser'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 59 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 60 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:57:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:28.417Z",
+                      "startTime": "2026-07-21T14:29:19.695Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-da0d1-sername-and-valid-password--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-5d4b7-username-and-valid-password-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -385,69 +385,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-44a9f4cbaca55bc4b9cb",
+              "id": "41d3fd2474a19feb00a1-9e99f344b13238134298",
               "file": "login.spec.ts",
-              "line": 55,
+              "line": 56,
               "column": 7
             },
             {
-              "title": "LGN-TC-006: Verify login failure with a valid username and invalid password.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 6,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 30079,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:62:11\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:54:28.484Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-c4175-rname-and-invalid-password--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-ab471dfc1e0f2070d0e4",
-              "file": "login.spec.ts",
-              "line": 61,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-007: Verify login failure with both invalid username and invalid password.",
+              "title": "LGN-TC-006: Verify login failure with a valid username and invalid password",
               "ok": false,
               "tags": [],
               "tests": [
@@ -462,7 +406,7 @@
                       "workerIndex": 5,
                       "parallelIndex": 3,
                       "status": "timedOut",
-                      "duration": 30087,
+                      "duration": 31168,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -474,22 +418,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 57,
+                            "line": 71
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:68:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\n\n\u001b[0m \u001b[90m 69 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'WrongPassword'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 71 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 72 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 73 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 74 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:71:57\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:28.454Z",
+                      "startTime": "2026-07-21T14:29:19.669Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-5a76c-rname-and-invalid-password--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-749ce-ername-and-invalid-password-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -497,13 +441,47 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-91206b9032f1318f6a44",
+              "id": "41d3fd2474a19feb00a1-fb34331e2fd8e2b7b55c",
               "file": "login.spec.ts",
-              "line": 67,
+              "line": 66,
               "column": 7
             },
             {
-              "title": "LGN-TC-008: Verify login failure when attempting to use a non-existent but validly formatted username.",
+              "title": "LGN-TC-007: Verify login failure with both invalid username and invalid password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 27605,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:29:19.635Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-782ecdb5cc9d8c696243",
+              "file": "login.spec.ts",
+              "line": 76,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-008: Verify login failure when attempting to use a non-existent but validly formatted username",
               "ok": false,
               "tags": [],
               "tests": [
@@ -516,9 +494,9 @@
                   "results": [
                     {
                       "workerIndex": 7,
-                      "parallelIndex": 0,
+                      "parallelIndex": 1,
                       "status": "timedOut",
-                      "duration": 30089,
+                      "duration": 31846,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -530,22 +508,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 57,
+                            "line": 91
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:74:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\n\n\u001b[0m \u001b[90m 89 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 93 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 94 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:91:57\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:28.453Z",
+                      "startTime": "2026-07-21T14:29:19.689Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-1f3e2-validly-formatted-username--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-12cee--validly-formatted-username-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -553,14 +531,48 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-ff26996aa4ba9a29cd98",
+              "id": "41d3fd2474a19feb00a1-cc1b5b0703355e8e833c",
               "file": "login.spec.ts",
-              "line": 73,
+              "line": 86,
               "column": 7
             },
             {
-              "title": "LGN-TC-009: Verify system resilience against SQL injection in the username field.",
-              "ok": false,
+              "title": "LGN-TC-009: Verify system resilience against SQL injection in the username field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 22743,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:29:47.466Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-6f07bc0a9ce0dd497da3",
+              "file": "login.spec.ts",
+              "line": 96,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-010: Verify system resilience against SQL injection in the password field",
+              "ok": true,
               "tags": [],
               "tests": [
                 {
@@ -572,50 +584,28 @@
                   "results": [
                     {
                       "workerIndex": 8,
-                      "parallelIndex": 2,
-                      "status": "timedOut",
-                      "duration": 30121,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:81:11\u001b[22m"
-                        }
-                      ],
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28794,
+                      "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:59.774Z",
+                      "startTime": "2026-07-21T14:29:50.967Z",
                       "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-51eb8-tion-in-the-username-field--chromium\\error-context.md"
-                        }
-                      ]
+                      "attachments": []
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-5098d233866c4ca4ca8d",
+              "id": "41d3fd2474a19feb00a1-89070c65e2436992de62",
               "file": "login.spec.ts",
-              "line": 79,
+              "line": 106,
               "column": 7
             },
             {
-              "title": "LGN-TC-010: Verify system resilience against SQL injection in the password field.",
+              "title": "LGN-TC-011: Verify login with a username at its minimum valid length",
               "ok": false,
               "tags": [],
               "tests": [
@@ -628,9 +618,9 @@
                   "results": [
                     {
                       "workerIndex": 9,
-                      "parallelIndex": 0,
+                      "parallelIndex": 3,
                       "status": "timedOut",
-                      "duration": 30107,
+                      "duration": 30045,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -642,22 +632,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 68,
+                            "line": 125
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:88:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 123 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 124 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 125 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 126 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(\u001b[33mORANGEHRM_DASHBOARD_URL_PARTIAL\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 127 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 128 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:125:68\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:59.813Z",
+                      "startTime": "2026-07-21T14:29:52.011Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-11b6b-tion-in-the-password-field--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-95211-at-its-minimum-valid-length-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -665,13 +655,13 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-83a4da86246ba5548ce7",
+              "id": "41d3fd2474a19feb00a1-eba66f45b41a2c5e269c",
               "file": "login.spec.ts",
-              "line": 86,
+              "line": 120,
               "column": 7
             },
             {
-              "title": "LGN-TC-011: Verify login with a username at its minimum valid length.",
+              "title": "LGN-TC-012: Verify login with a password at its minimum valid length",
               "ok": false,
               "tags": [],
               "tests": [
@@ -684,9 +674,9 @@
                   "results": [
                     {
                       "workerIndex": 10,
-                      "parallelIndex": 3,
+                      "parallelIndex": 1,
                       "status": "timedOut",
-                      "duration": 30081,
+                      "duration": 30037,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -698,22 +688,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 68,
+                            "line": 134
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:99:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 132 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'p'\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// Assumes 'p' is a valid password for Admin user\u001b[39m\n \u001b[90m 133 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 134 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 135 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(\u001b[33mORANGEHRM_DASHBOARD_URL_PARTIAL\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 136 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 137 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:134:68\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:59.868Z",
+                      "startTime": "2026-07-21T14:29:52.679Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-81ef2-t-its-minimum-valid-length--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-b2781-at-its-minimum-valid-length-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -721,13 +711,125 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-989d931bceabb49818b7",
+              "id": "41d3fd2474a19feb00a1-5a8e12a6e2597b512876",
               "file": "login.spec.ts",
-              "line": 95,
+              "line": 129,
               "column": 7
             },
             {
-              "title": "LGN-TC-012: Verify login with a password at its minimum valid length.",
+              "title": "LGN-TC-013: Verify login with a username at its maximum valid length",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 30057,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 68,
+                            "line": 144
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Dashboard' })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dashboard' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 142 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 143 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 144 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Dashboard'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 145 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(\u001b[33mORANGEHRM_DASHBOARD_URL_PARTIAL\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 146 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:144:68\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:30:10.244Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-63cad-at-its-maximum-valid-length-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-540ccc43e41e48e57277",
+              "file": "login.spec.ts",
+              "line": 138,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-014: Verify login with a password at its maximum valid length",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30095,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 16,
+                            "line": 150
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 148 |\u001b[39m   test(\u001b[32m'LGN-TC-014: Verify login with a password at its maximum valid length'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 149 |\u001b[39m     \u001b[36mconst\u001b[39m maxLenPassword \u001b[33m=\u001b[39m \u001b[32m'b'\u001b[39m\u001b[33m.\u001b[39mrepeat(\u001b[35m255\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// Assumes max length 255 for password\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 150 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 151 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 152 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(maxLenPassword)\u001b[33m;\u001b[39m \u001b[90m// Assumes Admin user has this password\u001b[39m\n \u001b[90m 153 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:150:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:30:19.983Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-92e20-at-its-maximum-valid-length-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-b935ffda82623bf9b50b",
+              "file": "login.spec.ts",
+              "line": 148,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-015: Verify system handling of a username exceeding maximum allowed length",
               "ok": false,
               "tags": [],
               "tests": [
@@ -740,51 +842,59 @@
                   "results": [
                     {
                       "workerIndex": 11,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 30067,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 20200,
                       "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:166:57",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 57,
+                          "line": 166
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 164 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m     \u001b[90m// OrangeHRM generally shows \"Invalid credentials\" if the input is deemed invalid.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 168 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 169 |\u001b[39m     \u001b[90m// Optionally check if the input itself truncated, if it's client-side controlled\u001b[39m\u001b[0m"
                       },
                       "errors": [
                         {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 57,
+                            "line": 166
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:108:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Invalid credentials')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Invalid credentials')\u001b[22m\n\u001b[2m    - waiting for\" https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 164 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m     \u001b[90m// OrangeHRM generally shows \"Invalid credentials\" if the input is deemed invalid.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Invalid credentials'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 168 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 169 |\u001b[39m     \u001b[90m// Optionally check if the input itself truncated, if it's client-side controlled\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:166:57\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:54:59.933Z",
+                      "startTime": "2026-07-21T14:30:23.171Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-f200c-t-its-minimum-valid-length--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-c0d99-ding-maximum-allowed-length-chromium\\error-context.md"
                         }
-                      ]
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 57,
+                        "line": 166
+                      }
                     }
                   ],
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-d614ec9d033aa088d5fc",
+              "id": "41d3fd2474a19feb00a1-63a55efd0ad31b7b5647",
               "file": "login.spec.ts",
-              "line": 104,
+              "line": 158,
               "column": 7
             },
             {
-              "title": "LGN-TC-013: Verify login with a username at its maximum valid length.",
-              "ok": false,
+              "title": "LGN-TC-016: Verify system handling of a password exceeding maximum allowed length",
+              "ok": true,
               "tags": [],
               "tests": [
                 {
@@ -796,50 +906,28 @@
                   "results": [
                     {
                       "workerIndex": 12,
-                      "parallelIndex": 2,
-                      "status": "timedOut",
-                      "duration": 30113,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:117:11\u001b[22m"
-                        }
-                      ],
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 28344,
+                      "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:55:31.140Z",
+                      "startTime": "2026-07-21T14:30:23.761Z",
                       "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-9ee26-t-its-maximum-valid-length--chromium\\error-context.md"
-                        }
-                      ]
+                      "attachments": []
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-9e1a6b73130b85acf8f3",
+              "id": "41d3fd2474a19feb00a1-a2b4657129ae5496aaa7",
               "file": "login.spec.ts",
-              "line": 113,
+              "line": 173,
               "column": 7
             },
             {
-              "title": "LGN-TC-014: Verify login with a password at its maximum valid length.",
+              "title": "LGN-TC-017: Verify login behavior with username containing leading/trailing spaces",
               "ok": false,
               "tags": [],
               "tests": [
@@ -852,9 +940,9 @@
                   "results": [
                     {
                       "workerIndex": 13,
-                      "parallelIndex": 0,
+                      "parallelIndex": 2,
                       "status": "timedOut",
-                      "duration": 30067,
+                      "duration": 30099,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -866,22 +954,22 @@
                         {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 16,
+                            "line": 188
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:126:11\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 186 |\u001b[39m\n \u001b[90m 187 |\u001b[39m   test(\u001b[32m'LGN-TC-017: Verify login behavior with username containing leading/trailing spaces'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 188 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 189 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m' Admin '\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// With leading/trailing spaces\u001b[39m\n \u001b[90m 190 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 191 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:188:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:55:31.220Z",
+                      "startTime": "2026-07-21T14:30:41.170Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-041f5-t-its-maximum-valid-length--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-20342-ing-leading-trailing-spaces-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -889,13 +977,175 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-a25b948be7cdeadd3f74",
+              "id": "41d3fd2474a19feb00a1-8c45babe0301de8e8db2",
               "file": "login.spec.ts",
-              "line": 122,
+              "line": 187,
               "column": 7
             },
             {
-              "title": "LGN-TC-015: Verify system handling of a username exceeding maximum allowed length.",
+              "title": "LGN-TC-018: Verify login behavior with password containing leading/trailing spaces",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 23968,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:30:44.398Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-d479788bf652d1d6feee",
+              "file": "login.spec.ts",
+              "line": 198,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-019: Verify validation message for an empty Username field",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 24483,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:215:109",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 109,
+                          "line": 215
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 213 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 214 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to username field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 215 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 216 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 217 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 218 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 109,
+                            "line": 215
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 213 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 214 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to username field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 215 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 216 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 217 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 218 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:215:109\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:30:50.908Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-e2eda-for-an-empty-Username-field-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 109,
+                        "line": 215
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-ea6ab129dde36103f457",
+              "file": "login.spec.ts",
+              "line": 210,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-020: Verify validation message for an empty Password field",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 27703,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:225:109",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 109,
+                          "line": 225
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 223 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 224 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to password field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 225 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(3) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 226 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 227 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 228 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                            "column": 109,
+                            "line": 225
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(3) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 223 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 224 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to password field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 225 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(3) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 226 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 227 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 228 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:225:109\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-21T14:30:52.268Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-3e99a-for-an-empty-Password-field-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 109,
+                        "line": 225
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-41aacb0318468f8c7efd",
+              "file": "login.spec.ts",
+              "line": 220,
+              "column": 7
+            },
+            {
+              "title": "LGN-TC-021: Verify validation messages for both empty Username and Password fields",
               "ok": false,
               "tags": [],
               "tests": [
@@ -909,105 +1159,57 @@
                     {
                       "workerIndex": 14,
                       "parallelIndex": 3,
-                      "status": "timedOut",
-                      "duration": 30075,
+                      "status": "failed",
+                      "duration": 25801,
                       "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:234:109",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 109,
+                          "line": 234
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 232 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 233 |\u001b[39m     \u001b[90m// Both 'Required' messages should be visible\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 234 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 235 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(3) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 236 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 237 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
                       },
                       "errors": [
                         {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 109,
+                            "line": 234
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:133:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 232 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 233 |\u001b[39m     \u001b[90m// Both 'Required' messages should be visible\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 234 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 235 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(3) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 236 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 237 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:234:109\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:55:31.258Z",
+                      "startTime": "2026-07-21T14:31:08.532Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-f2a14-ing-maximum-allowed-length--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-c194f32fe9d25afdbada",
-              "file": "login.spec.ts",
-              "line": 131,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-016: Verify system handling of a password exceeding maximum allowed length.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 15,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 30063,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:141:11\u001b[22m"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-5b138-sername-and-Password-fields-chromium\\error-context.md"
                         }
                       ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:55:31.590Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-1b0c7-ing-maximum-allowed-length--chromium\\error-context.md"
-                        }
-                      ]
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 109,
+                        "line": 234
+                      }
                     }
                   ],
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-64e6400bdd070c6b1d31",
+              "id": "41d3fd2474a19feb00a1-2b90263c51939c712439",
               "file": "login.spec.ts",
-              "line": 139,
+              "line": 230,
               "column": 7
             },
             {
-              "title": "LGN-TC-017: Verify login behavior with username containing leading/trailing spaces.",
+              "title": "LGN-TC-022: Verify that \"Required\" validation appears for Username field upon losing focus",
               "ok": false,
               "tags": [],
               "tests": [
@@ -1021,49 +1223,57 @@
                     {
                       "workerIndex": 16,
                       "parallelIndex": 2,
-                      "status": "timedOut",
-                      "duration": 30063,
+                      "status": "failed",
+                      "duration": 25664,
                       "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:245:109",
+                        "location": {
+                          "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                          "column": 109,
+                          "line": 245
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 243 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[90m// Click into Password field to make Username lose focus\u001b[39m\n \u001b[90m 244 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to username field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 245 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 246 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 247 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 248 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
                       },
                       "errors": [
                         {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
+                            "column": 109,
+                            "line": 245
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:151:11\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.oxd-input-group:nth-child(2) > .oxd-text').filter({ hasText: 'Required' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 243 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[90m// Click into Password field to make Username lose focus\u001b[39m\n \u001b[90m 244 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to username field\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 245 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-group:nth-child(2) > .oxd-text'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'Required'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 246 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m \u001b[90m// User remains on login page\u001b[39m\n \u001b[90m 247 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 248 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:245:109\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:56:02.498Z",
+                      "startTime": "2026-07-21T14:31:12.299Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-0a78d-ng-leading-trailing-spaces--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-09c1a-ame-field-upon-losing-focus-chromium\\error-context.md"
                         }
-                      ]
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
+                        "column": 109,
+                        "line": 245
+                      }
                     }
                   ],
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-be4e70ca4bd01ca635d0",
+              "id": "41d3fd2474a19feb00a1-e895d89da0fa93fd0024",
               "file": "login.spec.ts",
-              "line": 147,
+              "line": 240,
               "column": 7
             },
             {
-              "title": "LGN-TC-018: Verify login behavior with password containing leading/trailing spaces.",
+              "title": "LGN-TC-023: Verify that \"Required\" validation appears for Password field upon losing focus",
               "ok": false,
               "tags": [],
               "tests": [
@@ -1078,63 +1288,7 @@
                       "workerIndex": 17,
                       "parallelIndex": 0,
                       "status": "timedOut",
-                      "duration": 30063,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 14,
-                            "line": 9
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m  7 |\u001b[39m \u001b[90m// Helper function for login to reuse in tests that require being logged in\u001b[39m\n \u001b[90m  8 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m login(page\u001b[33m:\u001b[39m any\u001b[33m,\u001b[39m username \u001b[33m=\u001b[39m \u001b[33mVALID_USERNAME\u001b[39m\u001b[33m,\u001b[39m password \u001b[33m=\u001b[39m \u001b[33mVALID_PASSWORD\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(username)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at login (C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:9:14)\u001b[22m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:157:11\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:56:02.584Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-3805c-ng-leading-trailing-spaces--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-f22c04cc6531e841c94b",
-              "file": "login.spec.ts",
-              "line": 156,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-019: Verify validation message for an empty Username field.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 18,
-                      "parallelIndex": 3,
-                      "status": "timedOut",
-                      "duration": 30071,
+                      "duration": 30117,
                       "error": {
                         "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
                         "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
@@ -1147,21 +1301,21 @@
                           "location": {
                             "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
                             "column": 16,
-                            "line": 165
+                            "line": 251
                           },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 163 |\u001b[39m\n \u001b[90m 164 |\u001b[39m   test(\u001b[32m'LGN-TC-019: Verify validation message for an empty Username field.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 165 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 166 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 167 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 168 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:165:16\u001b[22m"
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 249 |\u001b[39m\n \u001b[90m 250 |\u001b[39m   test(\u001b[32m'LGN-TC-023: Verify that \"Required\" validation appears for Password field upon losing focus'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 251 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mORANGEHRM_LOGIN_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 252 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[90m// Click into Password field\u001b[39m\n \u001b[90m 253 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[90m// Click into Username field to make Password lose focus\u001b[39m\n \u001b[90m 254 |\u001b[39m     \u001b[90m// Specific locator for 'Required' message next to password field\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:251:16\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-07-21T06:56:02.635Z",
+                      "startTime": "2026-07-21T14:31:16.508Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-b4797-or-an-empty-Username-field--chromium\\error-context.md"
+                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-cc7b2-ord-field-upon-losing-focus-chromium\\error-context.md"
                         }
                       ]
                     }
@@ -1169,233 +1323,9 @@
                   "status": "unexpected"
                 }
               ],
-              "id": "41d3fd2474a19feb00a1-9ba4baf8b3dc71ac983b",
+              "id": "41d3fd2474a19feb00a1-bf04b944551f854a3d3b",
               "file": "login.spec.ts",
-              "line": 164,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-020: Verify validation message for an empty Password field.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 19,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 30070,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 16,
-                            "line": 176
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 174 |\u001b[39m\n \u001b[90m 175 |\u001b[39m   test(\u001b[32m'LGN-TC-020: Verify validation message for an empty Password field.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 176 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 177 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[33mVALID_USERNAME\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 178 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 179 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:176:16\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:56:03.190Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-fd763-or-an-empty-Password-field--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-272bde9bf6c874f02567",
-              "file": "login.spec.ts",
-              "line": 175,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-021: Verify validation messages for both empty Username and Password fields.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 20,
-                      "parallelIndex": 2,
-                      "status": "timedOut",
-                      "duration": 30066,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 16,
-                            "line": 187
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 185 |\u001b[39m\n \u001b[90m 186 |\u001b[39m   test(\u001b[32m'LGN-TC-021: Verify validation messages for both empty Username and Password fields.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 187 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 188 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Login'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 189 |\u001b[39m\n \u001b[90m 190 |\u001b[39m     \u001b[36mconst\u001b[39m usernameRequiredMessage \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.oxd-input-field-bottom-space'\u001b[39m)\u001b[33m.\u001b[39mfilter({ has\u001b[33m:\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m) })\u001b[33m.\u001b[39mgetByText(\u001b[32m'Required'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:187:16\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:56:33.786Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-e548f-ername-and-Password-fields--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-8e29f1e28122074a2f43",
-              "file": "login.spec.ts",
-              "line": 186,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-022: Verify that 'Required' validation appears for Username field upon losing focus.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 21,
-                      "parallelIndex": 0,
-                      "status": "timedOut",
-                      "duration": 30055,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 16,
-                            "line": 199
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 197 |\u001b[39m\n \u001b[90m 198 |\u001b[39m   test(\u001b[32m'LGN-TC-022: Verify that \\'Required\\' validation appears for Username field upon losing focus.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 199 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 200 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 201 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m \u001b[90m// Makes username field lose focus\u001b[39m\n \u001b[90m 202 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:199:16\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:56:33.809Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-0c59d-me-field-upon-losing-focus--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-9eafed3868370fc60fb9",
-              "file": "login.spec.ts",
-              "line": 198,
-              "column": 7
-            },
-            {
-              "title": "LGN-TC-023: Verify that 'Required' validation appears for Password field upon losing focus.",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 22,
-                      "parallelIndex": 3,
-                      "status": "timedOut",
-                      "duration": 30047,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts",
-                            "column": 16,
-                            "line": 209
-                          },
-                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 207 |\u001b[39m\n \u001b[90m 208 |\u001b[39m   test(\u001b[32m'LGN-TC-023: Verify that \\'Required\\' validation appears for Password field upon losing focus.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 209 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 210 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 211 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m \u001b[90m// Makes password field lose focus\u001b[39m\n \u001b[90m 212 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\tests\\login.spec.ts:209:16\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-07-21T06:56:34.074Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Users\\Uddhav\\Desktop\\AI-powerd testing\\test-results\\login-OrangeHRM-Login-Feat-89c81-rd-field-upon-losing-focus--chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "41d3fd2474a19feb00a1-d499cb8caa8f4a1ab27f",
-              "file": "login.spec.ts",
-              "line": 208,
+              "line": 250,
               "column": 7
             }
           ]
@@ -1405,11 +1335,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-07-21T06:53:53.711Z",
-    "duration": 190692.83599999998,
-    "expected": 0,
+    "startTime": "2026-07-21T14:28:44.476Z",
+    "duration": 182424.99000000002,
+    "expected": 5,
     "skipped": 0,
-    "unexpected": 23,
+    "unexpected": 18,
     "flaky": 0
   }
 }
