@@ -1,16 +1,34 @@
 import { FailureCollector } from "./analyzers/FailureCollector";
-import {FailureClassifier} from "./analyzers/FailureClassifier";
+import { FailureClassifier } from "./analyzers/FailureClassifier";
 
-const collector = new FailureCollector();
-const classifier = new FailureClassifier();
+import { AIReportGenerator } from "./report/AIReportGenerator";
+import { RootCauseAnalyzer } from "./report/RootCauseAnalyzer";
 
-const failures = collector.collect(
-    "output/playwright-report.json"
-);
+async function main() {
+  const collector = new FailureCollector();
+  const classifier = new FailureClassifier();
 
-console.log("Failures collected:", failures.length);
-console.log(failures);
+  const failures = collector.collect("output/playwright-report.json");
 
-const classifiedFailure = classifier.classify(failures);
+  console.log("Failures collected:", failures.length);
+  console.log(failures);
 
-console.log(classifiedFailure);
+  const classifiedFailure = classifier.classify(failures);
+
+  console.log(classifiedFailure);
+
+  //======================for  AIReportGenerator====================================
+
+  const generator = new AIReportGenerator();
+
+  generator.generate(classifiedFailure, "reports/AI-Test-Report.md");
+
+  const rootCauseAnalyzer = new RootCauseAnalyzer();
+
+  await rootCauseAnalyzer.analyze(
+    "reports/AI-Test-Report.md",
+    "reports/AI-RootCause.md",
+  );
+}
+
+main().catch(console.error);
