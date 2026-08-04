@@ -1,6 +1,6 @@
 import { readRequirement } from "../utils/fileReader";
 import { saveOutput } from "../utils/fileWriter";
-import { IGenerator } from "../generators/IGenerator";
+import { IGenerator } from "../interfaces/IGenerator";
 
 export class RequirementProcessor{
     async process(

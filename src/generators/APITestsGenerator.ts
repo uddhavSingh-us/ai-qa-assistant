@@ -1,6 +1,6 @@
-import { IGenerator } from "./IGenerator";
+import { IGenerator } from "../interfaces/IGenerator";
 import {generateContent} from '../ai/aiClient';
-import {buildAPIPrompt} from '../prompts/APIPromt';
+import {buildAPIPrompt} from '../prompts/regenerateCodePrompt';
 
 
 class APITestsGenerator implements IGenerator{

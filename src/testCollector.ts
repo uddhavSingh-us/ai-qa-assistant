@@ -4,16 +4,25 @@ import { FailureClassifier } from "./analyzers/FailureClassifier";
 import { AIReportGenerator } from "./report/AIReportGenerator";
 import { RootCauseAnalyzer } from "./report/RootCauseAnalyzer";
 
+import { FixSuggestionGenerator } from "./report/FixSuggestionGenerator";
+
 async function main() {
   const collector = new FailureCollector();
   const classifier = new FailureClassifier();
 
-  const failures = collector.collect("output/playwright-report.json");
+  // const failures = collector.collect("output/playwright-report.json");
 
-  console.log("Failures collected:", failures.length);
-  console.log(failures);
+  // console.log("Failures collected:", failures.length);
+  // console.log(failures);
 
-  const classifiedFailure = classifier.classify(failures);
+  // const classifiedFailure = classifier.classify(failures);
+
+  const executionResult = collector.collect("output/playwright-report.json");
+
+  console.log("Total Tests:", executionResult.totalTests);
+  console.log("Failures collected:", executionResult.failures.length);
+
+  const classifiedFailure = classifier.classify(executionResult.failures);
 
   console.log(classifiedFailure);
 
@@ -28,6 +37,13 @@ async function main() {
   await rootCauseAnalyzer.analyze(
     "reports/AI-Test-Report.md",
     "reports/AI-RootCause.md",
+  );
+
+  const fixSuggestionGenerator = new FixSuggestionGenerator();
+
+  await fixSuggestionGenerator.generate(
+    "reports/AI-RootCause.md",
+    "reports/AI-FixSuggestions.md",
   );
 }
 

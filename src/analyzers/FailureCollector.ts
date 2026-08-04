@@ -1,112 +1,21 @@
-// import * as fs from "fs";
-// import {Failure } from "../models/Failure";
-
-// export class FailureCollector{
-//     collect(reportPath: string): Failure[]{
-//         const report = JSON.parse(
-//             fs.readFileSync(reportPath, "utf-8")
-//         );
-
-//         const failures:Failure[]= [];
-
-//         // We'll implement the parsing logic after seeing
-//         // the actual Playwright JSON structure.
-//         if(!report.suites){
-//             return failures;
-//         }
-
-//         report.suites.forEach((suite:any) => {
-//             this.processSuite(suite, failures);
-//         });
-//         return failures;
-
-//     }
-
-//     private processSuite(suite:any,failures:Failure[]){
-//         if(!suite.specs) return;
-
-//         suite.specs.forEach((spec:any)=>{
-//             this.processSpec(spec, failures);
-//         })
-//     }
-
-//     private processSpec(spec:any, failures:Failure[]){
-//         if(!spec.tests) return;
-
-//         spec.tests.forEach((test:any) => {
-//             this.processTest(spec.title, test, failures);
-
-//         });
-//     }
-
-//     private processTest(
-//         testName:string,
-//         test:any,
-//         failures:Failure[]
-//     ){
-//         if(!test.results) return;
-
-//         test.results.forEach((result:any) => {
-//             this.processResult(testName, result, failures);
-//         });
-//     };
-
-//     // private processResult(
-//     //     testName:string,
-//     //     result:any,
-//     //     failures:Failure[]
-//     // ){
-//     //     if(result.status !== "failed"){
-//     //         return;
-//     //     }
-
-//     //     failures.push({
-//     //        testName,
-//     //        status: "failed",
-//     //        errorMessage:result.error?.message ?? "",
-//     //        stackTrace: result.error?.stack ?? "",
-//     //        file:result.error?.location?.file ?? "",
-//     //        line: result.error?.location?.line ?? 0,
-//     //        column: result.error?.location?.column ?? 0
-//     //     })
-//     // }
-
-//     private processResult(
-//     testName: string,
-//     result: any,
-//     failures: Failure[]
-// ) {
-//     console.log("STATUS =>", result.status);
-
-//     if (result.status !== "failed") {
-//         return;
-//     }
-
-//     failures.push({
-//         testName,
-//         status: result.status,
-//         errorMessage: result.error?.message ?? "",
-//         stackTrace: result.error?.stack ?? "",
-//         file: result.error?.location?.file ?? "",
-//         line: result.error?.location?.line ?? 0,
-//         column: result.error?.location?.column ?? 0
-//     });
-// }
-
-// }
-
 import * as fs from "fs";
 import { Failure } from "../models/Failure";
+import { ExecutionResult } from "../models/ExecutionResult";
 
 export class FailureCollector {
-  public collect(reportPath: string): Failure[] {
+  public collect(reportPath: string): ExecutionResult {
     const report = JSON.parse(fs.readFileSync(reportPath, "utf-8"));
 
     const failures: Failure[] = [];
 
     this.processSuites(report.suites ?? [], failures);
 
-    return failures;
+    const totalTests = this.countTests(report.suites ?? []);
+
+    return {
+    totalTests,
+    failures
+};
   }
 
   private processSuites(suites: any[], failures: Failure[]) {
@@ -174,6 +83,24 @@ ${result.error?.stack ?? ""}`;
       callLog,
     });
   }
+
+  private countTests(suites: any[]): number {
+
+    let count = 0;
+
+    for (const suite of suites) {
+
+        if (suite.specs) {
+            count += suite.specs.length;
+        }
+
+        if (suite.suites) {
+            count += this.countTests(suite.suites);
+        }
+    }
+
+    return count;
+}
 
   private extractFailedAction(message: string): string {
 

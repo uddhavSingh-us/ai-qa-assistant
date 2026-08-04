@@ -129,36 +129,41 @@ export function buildRootCausePrompt(report:string):string{
 
 
 
-export function buldFixSuggestionPrompt(report:string):string{
+export function buildFixSuggestionPrompt(report: string): string {
   return `
     ${SYSTEM_PROMPT}
 
-    Analyze every Playwright failure.
+    You are a Senior Playwright Automation Architect.
+
+    Based on the following Root Cause Analysis Report, provide practical fixes for every failed test.
 
     For each failure provide:
 
-    ## Root Cause
+    ## Test Name
+
+    ## Root Cause Summary
 
     ## Recommended Fix
 
-    ## Better Locator
+    ## Better Locator (if applicable)
 
-    ## Better Wait Strategy
+    ## Better Wait Strategy (if applicable)
 
-    ## Better Assertion
+    ## Better Assertion (if applicable)
 
     ## Sample Playwright Code
+
+    ## Playwright Best Practice
 
     ## Confidence (0-100%)
 
     ${OUTPUT_RULES}
 
-    Execution Report
+    Root Cause Analysis Report
 
     ${report}
   `;
-};
-
+}
 
 
 //========================= Future Implements =================

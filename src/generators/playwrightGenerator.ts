@@ -1,4 +1,4 @@
-import { IGenerator } from "./IGenerator";
+import { IGenerator } from "../interfaces/IGenerator";
 import {generateContent} from "../ai/aiClient";
 import { buildPlaywrightPrompt } from "../prompts/playwrightPrompt";
 

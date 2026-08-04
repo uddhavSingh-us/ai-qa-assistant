@@ -16,4 +16,13 @@ export interface Failure {
   category?: string;
   confidence?: number;
   probableCause?: string;
+
+
+  //AI Analysis
+  rootCause?: string;
+  recommendedFix?: string;
+  betterLocator?: string;
+  betterWaitStrategy?: string;
+  betterAssertion?: string;
+  sampleCode?: string;
 };

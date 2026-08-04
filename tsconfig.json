@@ -46,4 +46,16 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
   }
+  //added here
+  ,
+"include": [
+  "src/**/*.ts"
+],
+"exclude": [
+  "node_modules",
+  "dist",
+  "tests",
+  "e2e",
+  "playwright.config.ts"
+]
 }
